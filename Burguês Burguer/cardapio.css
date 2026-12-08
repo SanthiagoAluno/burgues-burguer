@@ -1,0 +1,236 @@
+body {
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: #f5e6ae;
+    color: #4A2D20;
+}
+
+body a {
+    color: #4A2D20;
+}
+
+.cabecalho {  
+    font-size: 18px;  
+    background-color: #d99b45;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 60px;
+}
+
+.cabecalho ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 35px;
+}
+
+.cabecalho a {
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.menu a:hover {
+    transform: scale(1.08);
+}
+
+.cabecalho .botao-whatsapp {
+    color: #fff9e9;
+    background-color: #4A2D20;
+    border-radius: 8px;
+    padding: 12px 22px;
+    font-weight: bold;
+    transition: transform 0.2s ease;
+}
+
+.cabecalho .botao-whatsapp:hover {
+    font-size: 18px; 
+    transform: scale(1.06);
+    background-color: #362016;
+}
+
+.marca img {
+    max-width: 100%;
+    width: 90px;
+    display: block;
+}
+
+.cardapios {
+    padding: 80px 80px 20px;
+    text-align: right;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 95px;
+    line-height: 0.9;
+}
+
+.mais-vendidos {
+    background-color: #4A2D20;
+    color: #fff9e9;
+    padding: 100px 80px;
+}
+
+/* --------------------------------------------------------------- */
+
+.oferta-cardapio {
+    background-color: #4A2D20;
+    color: #fff9e9;
+    padding: 30px px;
+    position: relative; 
+    overflow: hidden;   
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 150px;
+    text-align: center;
+}
+
+.oferta-cardapio-cardapio h2,
+.oferta-cardapio span {
+    margin: 0;
+}
+
+.oferta-cardapio span h1 {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 95px;
+    font-weight: 900;
+    color: #F8B818;
+    line-height: 0.9;
+}
+
+.oferta-cardapio p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.4;
+    margin-top: 24px;
+    margin-bottom: 0;
+}
+
+.oferta-cardapio img {
+    position: absolute;
+    right: 40px;       
+    top: 50%;          
+    transform: translateY(-50%);
+    width: 620px;      
+    max-width: 50%;
+}
+
+
+
+.blocos {
+    background-color: #eec01a;
+    border: 1px solid #dddddd;
+    border-radius: 15px;
+    padding: 100px 30px 70px ;
+    width: 350px;
+    margin: 0 auto 60px 80px;  /* centraliza a caixa na página */
+    text-align: center; 
+    font-size: smaller;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.paragrafo{
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+font-size: 15px
+}
+.blocos a{
+    text-decoration: none;
+}
+.blocos .botão {
+    color: #ffe9e9;
+    background-color: #4A2D20;
+    border-radius: 8px;
+    padding: 12px 22px;
+    font-weight: bold;
+    transition: transform 0.2s ease;
+    border: none;
+    position: relative;
+}
+
+.blocos .botão:hover {
+    font-size: 12px; 
+    transform: scale(1.08);
+    background-color: #362016;
+    box-shadow: 0 12px 24px rgba(74, 45, 32, 0.25);
+}
+img{
+width: 15px;
+}
+.imagemhamburguer{
+    width: 100%;
+    max-width: 500px;      
+    height: 220px;     
+    object-fit: contain;     
+    display: inline-block;
+    margin: 0 auto 20px; 
+    transition: transform 0.3s ease;
+    
+}
+.blocos:hover .imagemhamburguer {
+    transform: scale(1.30);                        
+}
+.imagemhamburguer2{
+    width: 100%;
+    max-width: 500px;      
+    height: 210px;     
+    object-fit: contain;     
+    display: inline-block;
+    margin: 0 auto 20px; 
+    transition: transform 0.3s ease;
+    transform: scale(1.70);
+
+}
+.blocos:hover .imagemhamburguer2 {
+    transform: scale(2.20);
+}
+.imagemhamburguer3{
+    width: 100%;
+    max-width: 500px;      
+    height: 210px;     
+    object-fit: contain;     
+    display: inline-block;
+    margin: 0 auto 20px; 
+    transition: transform 0.3s ease;
+    transform: scale(1.10);
+}
+.blocos:hover .imagemhamburguer3 {
+    transform: scale(1.50);
+}
+.imagemhamburguer4{
+    width: 100%;
+    max-width: 500px;      
+    height: 210px;     
+    object-fit: contain;     
+    display: inline-block;
+    margin: 0 auto 20px; 
+    transition: transform 0.3s ease;
+    transform: scale(1.10);
+}
+.blocos:hover .imagemhamburguer4 {
+    transform: scale(1.50);
+}
+.lista-blocos {
+    margin-top:45px ;
+    padding: 5px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    padding: 0 80px 60px;;
+}
+
+.lista-blocos .blocos {
+    width: auto;   
+    margin: 0;     
+}
+
+#ver-mais {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}

@@ -37,7 +37,7 @@ body a {
     transform: scale(1.08);
 }
 
-.menu li:first-child a {
+.menu a.ativo {
     border-bottom: 2px solid #4A2D20;
     padding-bottom: 4px;
 }
