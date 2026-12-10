@@ -4,7 +4,7 @@
 
 /* PALETA DE CORES */
 :root {
-    --amarelo: #f5e6ae;
+    --amarelo: #F8B818;
     --marrom: #4A2D20;
     --marrom-escuro: #362016;
     --caramelo: #8B5E3C;
@@ -23,59 +23,88 @@ body a {
     color: var(--marrom);
 }
 
-/* CABEÇALHO / MENU (usado em index e cardápio) */
+/* CABEÇALHO EM FORMATO DE PÍLULA ÚNICA */
 .cabecalho {
-    font-size: 18px;
-    background-color: var(--mostarda);
+    font-size: 16px;
+    background-color: var(--marrom);
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    padding: 16px 60px;
+    padding: 20px 60px;
+}
+
+/* Metade esquerda da pílula (Logo) */
+.marca {
+    background-color: var(--amarelo);
+    height: 76px;
+    padding: 0 20px 0 28px;
+    border-radius: 999px 0 0 999px;
+    display: flex;
+    align-items: center;
+}
+
+.marca img {
+    max-width: 100%;
+    width: 62px;
+    display: block;
+}
+
+/* Metade direita da pílula (Links do menu) */
+.menu {
+    background-color: var(--amarelo);
+    height: 76px;
+    padding: 0 36px 0 16px;
+    border-radius: 0 999px 999px 0;
+    display: flex;
+    align-items: center;
+    margin-left: -1px;
+    margin-right: auto;
 }
 
 .cabecalho ul {
     display: flex;
+    align-items: center;
     list-style: none;
     margin: 0;
     padding: 0;
-    gap: 35px;
+    gap: 32px;
 }
 
 .cabecalho a {
     text-decoration: none;
     font-weight: bold;
     display: inline-block;
-    transition: transform 0.2s ease, border-color 0.2s ease;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.menu a {
+    color: var(--marrom);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 6px 0;
 }
 
 .menu a:hover {
-    transform: scale(1.08);
+    transform: scale(1.06);
+    color: var(--marrom-escuro);
 }
 
 .menu a.ativo {
     border-bottom: 2px solid var(--marrom);
-    padding-bottom: 4px;
 }
 
+/* Botão WhatsApp na direita */
 .cabecalho .botao-whatsapp {
-    color: var(--creme);
-    background-color: var(--marrom);
-    border-radius: 8px;
-    padding: 12px 22px;
+    color: var(--marrom);
+    background-color: var(--amarelo);
+    border-radius: 999px;
+    padding: 14px 26px;
     font-weight: bold;
-    transition: transform 0.2s ease;
+    transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
 .cabecalho .botao-whatsapp:hover {
-    font-size: 18px;
     transform: scale(1.06);
-    background-color: var(--marrom-escuro);
-}
-
-.marca img {
-    max-width: 100%;
-    width: 90px;
-    display: block;
+    background-color: var(--creme);
 }
 
 /* SEÇÃO ESCURA (idêntica em index e cardápio) */
