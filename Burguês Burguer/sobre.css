@@ -13,6 +13,9 @@ h1, h2 {
     font-family: 'Archivo Black', sans-serif;
 }
 
+#nossa-historia {
+    color: var(--marrom);
+}
 
 .pagina-sobre main,
 .pagina-sobre .rodape {
@@ -41,9 +44,11 @@ h1, h2 {
 }
 
 .hero p {
+    color: #e5b66f;
     font-size: 19px;
     letter-spacing: 2px;
 }
+
 
 .sobre {
     max-width: 1100px;
@@ -62,7 +67,7 @@ h1, h2 {
     font-family: Arial, sans-serif;
     font-size: 17px;
     line-height: 1.9;
-    color: #d4c9ba;
+    color: var(--marrom);
     margin-bottom: 20px;
 }
 
@@ -97,19 +102,19 @@ h1, h2 {
 }
 
 .frase {
-    background: #a77b3e;
-    color: #171411;
+    background: var(--marrom);
     text-align: center;
     padding: 65px 25px;
 }
 
 .frase h2 {
+    color: #e5b66f;
     font-size: 30px;
     font-style: italic;
 }
 
 .rodape {
-    background: #0d0c0a;
+    background:var(--marrom);
     text-align: center;
     padding: 30px;
     color: #b9a991;
