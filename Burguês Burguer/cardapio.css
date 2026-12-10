@@ -1,236 +1,143 @@
+/* =========================================================
+   CARDAPIO.CSS — apenas a página do cardápio (carregar depois do style.css)
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+    --marrom: #4A2D20;
+    --marrom-escuro: #362016;
+    --amarelo: #F8B818;
+    --amarelo-card: #eec01a;
+    --creme: #fff9e9;
+    --borda: #e8d9b5;
+}
+
 body {
-    margin: 0;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    background-color: #f5e6ae;
-    color: #4A2D20;
+    font-family: "Space Mono", monospace;
 }
 
-body a {
-    color: #4A2D20;
+h1, h2 {
+    font-family: 'Archivo Black', sans-serif;
 }
 
-.cabecalho {  
-    font-size: 18px;  
-    background-color: #d99b45;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 16px 60px;
-}
-
-.cabecalho ul {
-    display: flex;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    gap: 35px;
-}
-
-.cabecalho a {
-    text-decoration: none;
-    font-weight: bold;
-    display: inline-block;
-    transition: transform 0.2s ease, border-color 0.2s ease;
-}
-
-.menu a:hover {
-    transform: scale(1.08);
-}
-
+/* Diferença do cabeçalho global: botão arredondado */
 .cabecalho .botao-whatsapp {
-    color: #fff9e9;
-    background-color: #4A2D20;
     border-radius: 999px;
-    padding: 12px 22px;
-    font-weight: bold;
-    transition: transform 0.2s ease;
 }
 
-.cabecalho .botao-whatsapp:hover {
-    font-size: 18px; 
-    transform: scale(1.06);
-    background-color: #362016;
-}
-
-.marca img {
-    max-width: 100%;
-    width: 90px;
-    display: block;
-}
-
-.cardapios {
-    padding: 80px 80px 20px;
-    text-align: right;
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: 900;
-    font-size: 95px;
-    line-height: 0.9;
-}
-
-.mais-vendidos {
-    background-color: #4A2D20;
-    color: #fff9e9;
-    padding: 100px 80px;
-}
-
-/* --------------------------------------------------------------- */
-
+/* ---------- Faixa de título ---------- */
 .oferta-cardapio {
-    background-color: #4A2D20;
-    color: #fff9e9;
-    padding: 30px px;
-    position: relative; 
-    overflow: hidden;   
-
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    min-height: 150px;
+    background-color: var(--marrom);
+    color: var(--creme);
+    padding: 56px 24px;
     text-align: center;
 }
 
-.oferta-cardapio-cardapio h2,
-.oferta-cardapio span {
+.oferta-cardapio h1 {
     margin: 0;
-}
-
-.oferta-cardapio span h1 {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 95px;
-    font-weight: 900;
-    color: #F8B818;
-    line-height: 0.9;
+    font-size: clamp(48px, 9vw, 95px);
+    color: var(--amarelo);
+    line-height: 0.95;
 }
 
 .oferta-cardapio p {
-    font-family: Arial, Helvetica, sans-serif;
+    margin: 16px 0 0;
     font-size: 18px;
     line-height: 1.4;
-    margin-top: 24px;
-    margin-bottom: 0;
 }
 
-.oferta-cardapio img {
-    position: absolute;
-    right: 40px;       
-    top: 50%;          
-    transform: translateY(-50%);
-    width: 620px;      
-    max-width: 50%;
-}
-
-
-
-.blocos {
-    background-color: #eec01a;
-    border: 1px solid #dddddd;
-    border-radius: 18px;
-    padding: 100px 30px 70px ;
-    width: 350px;
-    margin: 0 auto 60px 80px;  /* centraliza a caixa na página */
-    text-align: center; 
-    font-size: smaller;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-.paragrafo{
-font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-font-size: 15px
-}
-.blocos a{
-    text-decoration: none;
-}
-.blocos .botão {
-    color: #ffe9e9;
-    background-color: #4A2D20;
-    border-radius: 999px;
-    padding: 12px 22px;
-    font-weight: bold;
-    transition: transform 0.2s ease;
-    border: none;
-    position: relative;
-}
-
-.blocos .botão:hover {
-    font-size: 12px; 
-    transform: scale(1.08);
-    background-color: #362016;
-    box-shadow: 0 12px 24px rgba(74, 45, 32, 0.25);
-}
-img{
-width: 15px;
-}
-.imagemhamburguer{
-    width: 100%;
-    max-width: 500px;      
-    height: 220px;     
-    object-fit: contain;     
-    display: inline-block;
-    margin: 0 auto 20px; 
-    transition: transform 0.3s ease;
-    
-}
-.blocos:hover .imagemhamburguer {
-    transform: scale(1.30);                        
-}
-.imagemhamburguer2{
-    width: 100%;
-    max-width: 500px;      
-    height: 210px;     
-    object-fit: contain;     
-    display: inline-block;
-    margin: 0 auto 20px; 
-    transition: transform 0.3s ease;
-    transform: scale(1.70);
-
-}
-.blocos:hover .imagemhamburguer2 {
-    transform: scale(2.20);
-}
-.imagemhamburguer3{
-    width: 100%;
-    max-width: 500px;      
-    height: 210px;     
-    object-fit: contain;     
-    display: inline-block;
-    margin: 0 auto 20px; 
-    transition: transform 0.3s ease;
-    transform: scale(1.10);
-}
-.blocos:hover .imagemhamburguer3 {
-    transform: scale(1.50);
-}
-.imagemhamburguer4{
-    width: 100%;
-    max-width: 500px;      
-    height: 210px;     
-    object-fit: contain;     
-    display: inline-block;
-    margin: 0 auto 20px; 
-    transition: transform 0.3s ease;
-    transform: scale(1.10);
-}
-.blocos:hover .imagemhamburguer4 {
-    transform: scale(1.50);
-}
+/* ---------- Grade de cards ---------- */
 .lista-blocos {
-    margin-top:45px ;
-    padding: 5px;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 24px;
-    padding: 0 80px 60px;;
+    padding: 56px 80px 80px;
+    max-width: 1280px;
+    margin: 0 auto;
 }
 
-.lista-blocos .blocos {
-    width: auto;   
-    margin: 0;     
-}
-
-#ver-mais {
+/* ---------- Card padrão ---------- */
+.blocos {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    background-color: #fffdf4;
+    border: 2px solid var(--borda);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: border-color 0.2s ease;
+}
+
+/* Foto: mesma altura em todos os cards */
+.blocos .foto {
+    height: 220px;
+    background-color: var(--amarelo-card);
+    display: flex;
     align-items: center;
-    padding: 30px;
+    justify-content: center;
+    padding: 16px;
+}
+
+.blocos .foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.blocos .corpo {
+    flex: 1;
+    padding: 20px 20px 8px;
+}
+
+.nomehamburguer {
+    margin: 0 0 8px;
+    font-size: 20px;
+    line-height: 1.2;
+    color: var(--marrom);
+}
+
+.paragrafo {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #5b4a40;
+}
+
+/* Preço e ação sempre alinhados na base */
+.blocos .rodape {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 20px 20px;
+}
+
+.preco {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 22px;
+    color: var(--marrom);
+    white-space: nowrap;
+}
+
+.botao-add {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--creme);
+    background-color: var(--marrom);
+    text-decoration: none;
+    border-radius: 999px;
+    padding: 12px 22px;
+    transition: background-color 0.2s ease;
+}
+
+.botao-add:hover {
+    background-color: var(--marrom-escuro);
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 900px) {
+    .lista-blocos {
+        padding: 40px 24px 60px;
+    }
 }

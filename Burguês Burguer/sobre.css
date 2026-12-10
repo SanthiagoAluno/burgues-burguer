@@ -1,15 +1,18 @@
-* {
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+/* =========================================================
+   SOBRE.CSS — apenas a página "sobre" (carregar depois do style.css)
+   ========================================================= */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono&display=swap');
+
+body {
+    font-family: "Space Mono", monospace;
 }
 
-body.pagina-sobre {
-    
-    background-color: #171411;
-    color: #f5eee4;
+h1, h2 {
+    font-family: 'Archivo Black', sans-serif;
 }
+
 
 .pagina-sobre main,
 .pagina-sobre .rodape {
