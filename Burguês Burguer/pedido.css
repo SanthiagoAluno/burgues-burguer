@@ -1,0 +1,328 @@
+/* PALETA DE CORES*/
+:root{
+    --amarelo:#F5E6AE;
+    --MARROM: #4A2D20;
+    --caramelo: #8B5E3C;
+    --creme: #FFF9E9;
+    --mostarda: #D99B45;
+}
+/*CONFIGURAÇÕES GERAIS*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--amarelo);
+    color: var(--MARROM);
+}
+/*CONTEINER PRINCIPAL*/
+.container{
+    width: 90%;
+    max-width: 750px;
+    margin: 40px auto;
+}
+/*CABEÇALHO*/
+.cabecalho{
+    margin-bottom: 30px;
+}
+.cabecalho h1{
+    font-size: 32px;
+    color: var(--MARROM);
+    margin-bottom: 10px;
+}
+.cabecalho p{
+    color: var(--caramelo);
+    line-height: 1.5;
+}
+/*CARDS*/
+.card {
+
+    background-color: var(--creme);
+
+    padding: 28px;
+
+    border-radius: 16px;
+
+    margin-bottom: 22px;
+
+    box-shadow: 0 4px 12px rgba(74, 45, 32, 0.10);
+
+}
+
+.card h2 {
+
+    color: var(--marrom);
+
+    font-size: 22px;
+
+    margin-bottom: 20px;
+
+}
+
+.card h3 {
+
+    color: var(--caramelo);
+
+    margin: 22px 0 16px;
+
+}
+
+.descricao {
+
+    color: var(--caramelo);
+
+    margin-bottom: 20px;
+
+}
+
+/* CAMPOS */
+
+.campo {
+
+    display: flex;
+
+    flex-direction: column;
+
+    width: 100%;
+
+    margin-bottom: 18px;
+
+}
+
+.campo label {
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+
+    color: var(--marrom);
+
+}
+
+.campo input,
+
+.campo textarea {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: 1px solid var(--caramelo);
+
+    border-radius: 9px;
+
+    background-color: white;
+
+    color: var(--marrom);
+
+    font-size: 14px;
+
+    font-family: Arial, sans-serif;
+
+    outline: none;
+
+    transition: 0.3s;
+
+}
+
+.campo input:focus,
+
+.campo textarea:focus {
+
+    border: 2px solid var(--mostarda);
+
+}
+
+.campo input::placeholder,
+
+.campo textarea::placeholder {
+
+    color: #9B8A7B;
+
+}
+
+.campo textarea {
+
+    min-height: 100px;
+
+    resize: vertical;
+
+}
+
+/* LINHA DE CAMPOS */
+
+.linha {
+
+    display: flex;
+
+    gap: 15px;
+
+}
+
+.linha .campo {
+
+    flex: 1;
+
+}
+
+/* FORMAS DE PAGAMENTO */
+
+.pagamentos {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+
+    margin-bottom: 22px;
+
+}
+
+.opcao {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 16px;
+
+    border: 1px solid var(--caramelo);
+
+    border-radius: 10px;
+
+    background-color: white;
+
+    color: var(--marrom);
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.opcao:hover {
+
+    background-color: var(--amarelo);
+
+}
+
+.opcao input {
+
+    accent-color: var(--caramelo);
+
+    cursor: pointer;
+
+}
+
+.opcao:has(input:checked) {
+
+    border: 2px solid var(--mostarda);
+
+    background-color: var(--amarelo);
+
+    font-weight: bold;
+
+}
+
+/* CONFIRMAÇÃO */
+
+.confirmacao {
+
+    text-align: center;
+
+}
+
+.confirmacao p {
+
+    color: var(--caramelo);
+
+    margin-bottom: 22px;
+
+    line-height: 1.5;
+
+}
+
+/* BOTÃO */
+
+button {
+
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: var(--marrom);
+
+    color: var(--creme);
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+button:hover {
+
+    background-color: var(--caramelo);
+
+}
+
+button:active {
+
+    transform: scale(0.98);
+
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 550px) {
+
+    .container {
+
+        width: 92%;
+
+        margin: 25px auto;
+
+    }
+
+    .card {
+
+        padding: 20px;
+
+    }
+
+    .linha {
+
+        flex-direction: column;
+
+        gap: 0;
+
+    }
+
+    .pagamentos {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .cabecalho h1 {
+
+        font-size: 27px;
+
+    }
+
+}

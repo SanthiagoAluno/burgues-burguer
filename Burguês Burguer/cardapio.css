@@ -40,7 +40,7 @@ body a {
 .cabecalho .botao-whatsapp {
     color: #fff9e9;
     background-color: #4A2D20;
-    border-radius: 8px;
+    border-radius: 999px;
     padding: 12px 22px;
     font-weight: bold;
     transition: transform 0.2s ease;
@@ -125,7 +125,7 @@ body a {
 .blocos {
     background-color: #eec01a;
     border: 1px solid #dddddd;
-    border-radius: 15px;
+    border-radius: 18px;
     padding: 100px 30px 70px ;
     width: 350px;
     margin: 0 auto 60px 80px;  /* centraliza a caixa na página */
@@ -143,7 +143,7 @@ font-size: 15px
 .blocos .botão {
     color: #ffe9e9;
     background-color: #4A2D20;
-    border-radius: 8px;
+    border-radius: 999px;
     padding: 12px 22px;
     font-weight: bold;
     transition: transform 0.2s ease;
