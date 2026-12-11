@@ -1,0 +1,143 @@
+/* =========================================================
+   CARDAPIO.CSS — apenas a página do cardápio (carregar depois do style.css)
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+    --marrom: #4A2D20;
+    --marrom-escuro: #362016;
+    --amarelo: #F8B818;
+    --amarelo-card: #eec01a;
+    --creme: #fff9e9;
+    --borda: #e8d9b5;
+}
+
+body {
+    font-family: "Space Mono", monospace;
+}
+
+h1, h2 {
+    font-family: 'Archivo Black', sans-serif;
+}
+
+/* Diferença do cabeçalho global: botão arredondado */
+.cabecalho .botao-whatsapp {
+    border-radius: 999px;
+}
+
+/* ---------- Faixa de título ---------- */
+.oferta-cardapio {
+    background-color: var(--marrom);
+    color: var(--creme);
+    padding: 56px 24px;
+    text-align: center;
+}
+
+.oferta-cardapio h1 {
+    margin: 0;
+    font-size: clamp(48px, 9vw, 95px);
+    color: var(--amarelo);
+    line-height: 0.95;
+}
+
+.oferta-cardapio p {
+    margin: 16px 0 0;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+/* ---------- Grade de cards ---------- */
+.lista-blocos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+    padding: 56px 80px 80px;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* ---------- Card padrão ---------- */
+.blocos {
+    display: flex;
+    flex-direction: column;
+    background-color: #fffdf4;
+    border: 2px solid var(--borda);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: border-color 0.2s ease;
+}
+
+/* Foto: mesma altura em todos os cards */
+.blocos .foto {
+    height: 220px;
+    background-color: var(--amarelo-card);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.blocos .foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.blocos .corpo {
+    flex: 1;
+    padding: 20px 20px 8px;
+}
+
+.nomehamburguer {
+    margin: 0 0 8px;
+    font-size: 20px;
+    line-height: 1.2;
+    color: var(--marrom);
+}
+
+.paragrafo {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #5b4a40;
+}
+
+/* Preço e ação sempre alinhados na base */
+.blocos .rodape {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 20px 20px;
+}
+
+.preco {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 22px;
+    color: var(--marrom);
+    white-space: nowrap;
+}
+
+.botao-add {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--creme);
+    background-color: var(--marrom);
+    text-decoration: none;
+    border-radius: 999px;
+    padding: 12px 22px;
+    transition: background-color 0.2s ease;
+}
+
+.botao-add:hover {
+    background-color: var(--marrom-escuro);
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 900px) {
+    .lista-blocos {
+        padding: 40px 24px 60px;
+    }
+}
