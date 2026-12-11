@@ -27,37 +27,38 @@
         <a href="" class="botao-whatsapp">Peça por whatsapp</a>
     </header>
 
-    <main class="container" <header class="cabeçalho">
-        <h>Finalize o seu Pedido</h>
-        <p>Estamos quase lá! Preencha seus dados para receber seu pedido</p>
+    <main class="container">
+
+        <!-- TÍTULO DA PÁGINA -->
+        <header class="topo-pedido">
+            <h1>Finalize o seu Pedido</h1>
+            <p>Estamos quase lá! Preencha seus dados para receber seu pedido</p>
         </header>
-        <!--DADOS DO CLIENTE-->
+
+        <!-- DADOS DO CLIENTE -->
         <section class="card">
-
-
             <h2>Dados do cliente</h2>
+
             <div class="campo">
                 <label for="nome">Nome completo</label>
                 <input type="text" id="nome" placeholder="Digite seu nome">
             </div>
-
 
             <div class="campo">
                 <label for="telefone">Telefone</label>
                 <input type="tel" id="telefone" placeholder="(00) 00000-0000">
             </div>
 
-
             <h3>Endereço de entrega</h3>
-
-            <div class=campo>
-                <label for="numero">Número</label>
-                <input type="text" id="numero" placeholder="Número">
-            </div>
 
             <div class="campo">
                 <label for="rua">Rua/Avenida</label>
                 <input type="text" id="rua" placeholder="Nome da rua">
+            </div>
+
+            <div class="campo">
+                <label for="numero">Número</label>
+                <input type="text" id="numero" placeholder="Número">
             </div>
 
             <div class="campo">
@@ -67,91 +68,61 @@
 
             <div class="campo">
                 <label for="complemento">Complemento</label>
-                <input type="text" id="complemento" placeholder="Referencia, eemplo: casa, apartamento...">
+                <input type="text" id="complemento" placeholder="Referência, exemplo: casa, apartamento...">
+            </div>
+        </section>
+
+        <!-- RESUMO DO PEDIDO (preenchido pelo pedido.js) -->
+        <section class="card">
+            <h2>Seu pedido</h2>
+            <div id="resumoPedido"></div>
+        </section>
+
+        <!-- FORMAS DE PAGAMENTO -->
+        <section class="card">
+            <h2>Forma de pagamento</h2>
+            <p class="descricao">Escolha como deseja pagar seu pedido.</p>
+
+            <div class="pagamentos" id="formasPagamento">
+                <label class="opcao">
+                    <input type="radio" name="pagamento" value="pix">
+                    <span>Pix</span>
+                </label>
+
+                <label class="opcao">
+                    <input type="radio" name="pagamento" value="credito">
+                    <span>Cartão de crédito</span>
+                </label>
+
+                <label class="opcao">
+                    <input type="radio" name="pagamento" value="debito">
+                    <span>Cartão de débito</span>
+                </label>
+
+                <label class="opcao">
+                    <input type="radio" name="pagamento" value="dinheiro">
+                    <span>Dinheiro</span>
+                </label>
             </div>
 
-            <!-- FORMAS DE PAGAMENTO -->
+            <div class="campo">
+                <label for="troco">Precisa de troco?</label>
+                <input type="text" id="troco" placeholder="Troco para quanto?">
+            </div>
+        </section>
 
-            <section class="card">
+        <!-- CONFIRMAÇÃO -->
+        <section class="card confirmacao">
+            <h2>Confirmação do pedido</h2>
+            <p>Verifique seus dados e confirme seu pedido.</p>
 
-                <h2>Forma de pagamento</h2>
-
-                <p class="descricao">
-
-                    Escolha como deseja pagar seu pedido.
-
-                </p>
-
-                <!-- O JAVASCRIPT PODE ADICIONAR QUANTAS OPÇÕES QUISER -->
-
-                <div class="pagamentos" id="formasPagamento">
-
-                    <label class="opcao">
-
-                        <input type="radio" name="pagamento" value="pix">
-
-                        <span>Pix</span>
-
-                    </label>
-
-                    <label class="opcao">
-
-                        <input type="radio" name="pagamento" value="credito">
-
-                        <span>Cartão de crédito</span>
-
-                    </label>
-
-                    <label class="opcao">
-
-                        <input type="radio" name="pagamento" value="debito">
-
-                        <span>Cartão de débito</span>
-
-                    </label>
-
-                    <label class="opcao">
-
-                        <input type="radio" name="pagamento" value="dinheiro">
-
-                        <span>Dinheiro</span>
-
-                    </label>
-
-                </div>
-
-                <div class="campo">
-
-                    <label for="troco">Precisa de troco?</label>
-
-                    <input type="text" id="troco" placeholder="Troco para quanto?">
-
-                </div>
-
-            </section>
-
-            <!-- CONFIRMAÇÃO -->
-
-            <section class="card confirmacao">
-
-                <h2>Confirmação do pedido</h2>
-
-                <p>
-
-                    Verifique seus dados e confirme seu pedido.
-
-                </p>
-
-                <button type="button" id="confirmarPedido">
-
-                    Confirmar pedido
-
-                </button>
-
-            </section>
+            <button type="button" id="confirmarPedido">Confirmar pedido</button>
+        </section>
 
     </main>
 
+    <script src="script.js"></script>
+    <script src="pedido.js"></script>
 </body>
 
 </html>
