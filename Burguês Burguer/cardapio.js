@@ -11,7 +11,7 @@ for (var i = 0; i < botoes.length; i++) {
         var card = this.closest(".blocos");
         var nome = card.querySelector(".nomehamburguer").textContent.trim();
 
-        // Adiciona e deixa o link seguir normalmente para pedido.html
+      
         adicionarItem(nome);
     });
 }
