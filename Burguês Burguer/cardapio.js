@@ -3,7 +3,7 @@
    Carregar depois do script.js
    ========================================================= */
 
-// Pega todos os botões "Pedir"
+
 var botoes = document.querySelectorAll(".botao-add");
 
 for (var i = 0; i < botoes.length; i++) {
