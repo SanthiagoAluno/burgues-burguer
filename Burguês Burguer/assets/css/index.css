@@ -5,7 +5,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap');
 
 :root {
-    --amarelo-card: #eec01a;
+    --amarelo-card: #f8aa18;
     --borda: #e8d9b5;
 }
 
@@ -13,7 +13,8 @@ body {
     font-family: "Space Mono", monospace;
 }
 
-h1, h2 {
+h1,
+h2 {
     font-family: 'Archivo Black', sans-serif;
 }
 
@@ -82,6 +83,35 @@ h1, h2 {
     margin: 0 auto;
     padding: 56px 80px 0;
     box-sizing: border-box;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* Link "Ver cardápio completo" — fica acima do último card */
+.ver-completo {
+    font-family: 'Space Mono', monospace;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--marrom);
+    text-decoration: none;
+    border-bottom: 2px solid currentColor;
+    padding-bottom: 2px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: opacity 0.2s ease;
+}
+
+.ver-completo:hover {
+    opacity: 0.7;
+}
+
+.ver-completo .seta {
+    font-size: 18px;
 }
 
 /* ---------- Grade de cards ---------- */
@@ -93,6 +123,10 @@ h1, h2 {
     max-width: 1280px;
     margin: 0 auto;
     box-sizing: border-box;
+}
+
+.lista-blocos + .cardapios {
+    padding-top: 0;
 }
 
 /* ---------- Card padrão ---------- */
@@ -162,25 +196,4 @@ h1, h2 {
     width: 18px;
     height: 18px;
     object-fit: contain;
-}
-
-/* ---------- Card Ver mais ---------- */
-#ver-mais {
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 24px 20px;
-}
-
-#ver-mais .nomehamburguer {
-    margin: 0 0 12px;
-}
-
-#ver-mais .paragrafo {
-    flex: 0;
-    margin: 0 0 24px;
-}
-
-#ver-mais .botão {
-    margin: 0;
 }

@@ -8,7 +8,7 @@
     --marrom: #4A2D20;
     --marrom-escuro: #362016;
     --amarelo: #F8B818;
-    --amarelo-card: #eec01a;
+    --amarelo-card: #f8aa18;
     --creme: #fff9e9;
     --borda: #e8d9b5;
 }
@@ -17,7 +17,8 @@ body {
     font-family: "Space Mono", monospace;
 }
 
-h1, h2 {
+h1,
+h2 {
     font-family: 'Archivo Black', sans-serif;
 }
 
@@ -135,9 +136,35 @@ h1, h2 {
     background-color: var(--marrom-escuro);
 }
 
+/* ---------- Seções extras (acompanhamentos, bebidas) ---------- */
+.titulo-secao {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 24px 80px 0;
+    font-size: clamp(28px, 4vw, 40px);
+    color: var(--marrom);
+}
+
+.lista-blocos+.titulo-secao {
+    margin-top: -24px;
+}
+
+.titulo-secao+.lista-blocos {
+    padding-top: 24px;
+}
+
+.foto-emoji {
+    font-size: 96px;
+    line-height: 1;
+}
+
 /* ---------- Responsivo ---------- */
 @media (max-width: 900px) {
     .lista-blocos {
         padding: 40px 24px 60px;
+    }
+
+    .titulo-secao {
+        padding: 24px 24px 0;
     }
 }

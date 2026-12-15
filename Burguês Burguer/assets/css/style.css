@@ -1,8 +1,3 @@
-/* =========================================================
-   STYLE.CSS — GLOBAL (carregar em TODAS as páginas, antes do CSS da página)
-   ========================================================= */
-
-/* PALETA DE CORES */
 :root {
     --amarelo: #F8B818;
     --marrom: #4A2D20;
@@ -112,4 +107,90 @@ body a {
     background-color: var(--marrom);
     color: var(--creme);
     padding: 100px 80px;
+}
+
+/* RODAPÉ (todas as páginas) */
+.footer-site {
+    background-color: var(--marrom);
+    color: var(--creme);
+    font-family: "Space Mono", monospace;
+    padding: 56px 80px 24px;
+}
+
+.footer-conteudo {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1.4fr;
+    gap: 48px;
+}
+
+.footer-logo {
+    display: inline-flex;
+    align-items: center;
+    background-color: var(--amarelo);
+    border-radius: 999px;
+    padding: 10px 22px;
+}
+
+.footer-logo img {
+    width: 56px;
+    display: block;
+}
+
+.footer-marca p {
+    margin: 16px 0 0;
+    max-width: 320px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.footer-coluna h3 {
+    margin: 0 0 16px;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--amarelo);
+}
+
+.footer-coluna ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.footer-site a,
+body .footer-site a {
+    color: var(--creme);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-site a:hover {
+    color: var(--amarelo);
+}
+
+.footer-direitos {
+    max-width: 1280px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 249, 233, 0.2);
+    font-size: 13px;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .footer-site {
+        padding: 40px 24px 20px;
+    }
+
+    .footer-conteudo {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
 }
