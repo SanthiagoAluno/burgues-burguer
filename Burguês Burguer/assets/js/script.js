@@ -9,11 +9,26 @@ var WHATSAPP = "5531999999999";
 
 // Preços dos hambúrgueres (a home não mostra o preço, então guardamos aqui)
 var PRECOS = {
-    "Hambúrguer artesanal": 32.9,
-    "Bacon Supreme": 36.9,
-    "Double Cheese": 34.9,
-    "X-Bacon": 33.9,
-    "X-Egg": 29.9
+    "Hambúrguer artesanal": 42.9,
+    "Bacon Supreme": 48.9,
+    "Double Cheese": 46.9,
+    "X-Bacon": 44.9,
+    "X-Egg": 39.9,
+    "Cheddar Bacon Duplo": 54.9,
+    "X-Salada": 38.9,
+    "Triple Cheese": 47.9,
+    "X-Egg Bacon": 45.9,
+    "Burguer Barbecue": 49.9,
+    "Burguês Clássico": 36.9,
+    "Crispy Chicken": 41.9,
+    "Batata Frita": 24.9,
+    "Onion Rings": 26.9,
+    "Batata com Cheddar e Bacon": 32.9,
+    "Nuggets": 28.9,
+    "Refrigerante Lata": 9.0,
+    "Suco Natural": 14.0,
+    "Milkshake": 24.9,
+    "Água Mineral": 6.0
 };
 
 
