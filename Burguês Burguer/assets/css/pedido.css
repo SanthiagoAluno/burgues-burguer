@@ -3,14 +3,14 @@
    A paleta (:root) agora fica no style.css.
    ========================================================= */
 
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono&display=swap');
+
 /* CONFIGURAÇÕES GERAIS */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
-@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono&display=swap');
 
 body {
     font-family: "Space Mono", monospace;
