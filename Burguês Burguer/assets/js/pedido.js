@@ -18,18 +18,31 @@ function mostrarResumo() {
         return;
     }
 
-    var html = "";
+    var html = '<div class="lista-pedido">';
     for (var i = 0; i < carrinho.length; i++) {
         var item = carrinho[i];
+        var tituloMenos = item.quantidade === 1 ? "Remover " + item.nome : "Diminuir quantidade de " + item.nome;
+
         html = html +
-            '<p class="descricao">' +
-            item.quantidade + "x " + item.nome + " — " +
-            formatarMoeda(item.preco * item.quantidade) +
-            ' <button type="button" class="menos" data-posicao="' + i + '">-</button>' +
-            ' <button type="button" class="mais" data-posicao="' + i + '">+</button>' +
-            "</p>";
+            '<div class="item-pedido">' +
+                '<div class="item-info">' +
+                    '<span class="item-nome">' + item.nome + '</span>' +
+                    '<span class="item-unitario">' + formatarMoeda(item.preco) + ' cada</span>' +
+                '</div>' +
+                '<div class="item-controle">' +
+                    '<button type="button" class="menos" data-posicao="' + i + '" aria-label="' + tituloMenos + '" title="' + tituloMenos + '">−</button>' +
+                    '<span class="item-qtd">' + item.quantidade + '</span>' +
+                    '<button type="button" class="mais" data-posicao="' + i + '" aria-label="Aumentar quantidade de ' + item.nome + '" title="Aumentar quantidade">+</button>' +
+                '</div>' +
+                '<span class="item-subtotal">' + formatarMoeda(item.preco * item.quantidade) + '</span>' +
+            '</div>';
     }
-    html = html + "<h3>Total: " + formatarMoeda(calcularTotal(carrinho)) + "</h3>";
+    html = html + '</div>';
+    html = html +
+        '<div class="total-pedido">' +
+            '<span>Total</span>' +
+            '<strong>' + formatarMoeda(calcularTotal(carrinho)) + '</strong>' +
+        '</div>';
     resumo.innerHTML = html;
 
     // Liga os botões + e - que acabamos de criar
