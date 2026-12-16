@@ -1,0 +1,29 @@
+{
+    "name": "Burguês Burguer",
+    "short_name": "Burguês",
+    "description": "Hambúrgueres artesanais: veja o cardápio e faça seu pedido pelo WhatsApp.",
+    "lang": "pt-BR",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#FDC50D",
+    "theme_color": "#4A2D20",
+    "icons": [
+        {
+            "src": "assets/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/icons/icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
